@@ -1,6 +1,6 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">Deep Learning - Project: End to end solution using PyTorch</span>
+  <span class="headline">Deep Learning - Project: End to End Solution Using PyTorch</span>
 </h1>
 
 ## About
@@ -48,9 +48,9 @@ Your technical report will be hosted on GitHub Enterprise. Make sure it includes
 - The data set should have at least **1,000 samples** and include at least **three classes** for classification tasks.
 - Ensure that the data set requires meaningful preprocessing (e.g., text tokenization, resizing images, or data augmentation).
 
-### Example Data sets
+### Example Data Sets
 
-Here are some suggested data sets if you need inspiration:
+Need inspiration?  Here are some data sets you could use:
 - **Images**: [CIFAR-100](https://www.cs.toronto.edu/~kriz/cifar.html), [Fashion MNIST](https://github.com/zalandoresearch/fashion-mnist)
 - **Text**: [20 Newsgroups](http://qwone.com/~jason/20Newsgroups/), [IMDb Reviews](https://www.tensorflow.org/datasets/catalog/imdb_reviews)
 - **Transfer Learning**: [Flowers Recognition](https://www.kaggle.com/alxmamaev/flowers-recognition)
@@ -199,7 +199,6 @@ In order to pass the project, learners must earn a minimum score of 1 for each c
 ### REMEMBER:
 
 This is a learning environment and you are encouraged to try new things, even if they don't work out as well as you planned! While this rubric outlines what we look for in a _good_ project, it is up to you to go above and beyond to create a _great_ project. **Learn from your failures and you'll be prepared to succeed in the workforce**.
-
 
 ---
 
