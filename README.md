@@ -28,7 +28,7 @@ Materials must be submitted by the date provided by your instructor.
 Your technical report will be hosted on GitHub Enterprise. Make sure it includes:
 
 1. A **README.md** (that isn't this file)
-2. **Jupyter notebook(S)**: Include all code, visualizations, and explanations.  It does not have to be in just one notebook.
+2. **Jupyter notebook(s)**: Include all code, visualizations, and explanations.  It does not have to be in just one notebook.
 3. **Data set link**: Provide a link to your chosen data set.
 4. **Project report**: A 1-2 page markdown or PDF report summarizing:
    - Problem statement and data set.
