@@ -1,6 +1,6 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">Deep Learning - Project: End to end solution usng PyTorch</span>
+  <span class="headline">Deep Learning - Project: End to end solution using PyTorch</span>
 </h1>
 
 ## About
